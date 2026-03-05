@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upcoming Events - Emerald Greens Golf Club</title>
+    <meta name="description" content="Join us for tournaments, socials, and special events at Emerald Greens.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-header {
+            background: linear-gradient(rgba(27, 77, 62, 0.8), rgba(27, 77, 62, 0.8)), url('https://images.unsplash.com/photo-1576220258822-153087a05537?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            padding: 120px 0 60px;
+            text-align: center;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-golf-ball-tee" style="margin-right: 10px;"></i> Emerald Greens
+            </a>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="membership.html">Membership</a></li>
+                <li><a href="events.html" class="active">Events</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1>Upcoming Events</h1>
+            <p>Tournaments, socials, and gatherings for our community.</p>
+        </div>
+    </header>
+
+    <section class="section events-section" id="events-lifestyle">
+        <div class="golf-rain-container" id="events-golf-rain"></div>
+        <div class="container" style="position: relative; z-index: 2;">
+            <div class="event-grid">
+                <!-- Event 1 -->
+                <div class="event-card">
+                    <img src="STornament.png" alt="Spring Tournament">
+                    <div class="event-date">March 15, 2026</div>
+                    <div class="event-details">
+                        <h3>Spring Open Tournament</h3>
+                        <p>Kick off the season with our annual Spring Open. Open to all members and guests. Prizes for
+                            gross and net scores.</p>
+                        <button class="btn btn-outline event-btn" data-form="register"
+                            style="border-color: var(--primary-color); color: var(--primary-color); margin-top: 10px; font-size: 0.9rem; padding: 8px 20px; cursor: pointer; background: transparent;">Register
+                            Now</button>
+                    </div>
+                </div>
+
+                <!-- Event 2 -->
+                <div class="event-card">
+                    <img src="CharityGala.png" alt="Charity Gala">
+                    <div class="event-date">April 05, 2026</div>
+                    <div class="event-details">
+                        <h3>Charity Dinner Gala</h3>
+                        <p>Join us for an evening of fine dining and fundraising to support local youth sports programs.
+                            Black tie optional.</p>
+                        <button class="btn btn-outline event-btn" data-form="tickets"
+                            style="border-color: var(--primary-color); color: var(--primary-color); margin-top: 10px; font-size: 0.9rem; padding: 8px 20px; cursor: pointer; background: transparent;">Buy
+                            Tickets</button>
+                    </div>
+                </div>
+
+                <!-- Event 3 -->
+                <div class="event-card">
+                    <img src="https://images.unsplash.com/photo-1535131749006-b7f58c99034b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Junior Clinic">
+                    <div class="event-date">April 20, 2026</div>
+                    <div class="event-details">
+                        <h3>Junior Golf Clinic</h3>
+                        <p>A fun and educational workshop for aspiring young golfers aged 8-14. Equipment provided if
+                            needed.</p>
+                        <button class="btn btn-outline event-btn" data-form="signup"
+                            style="border-color: var(--primary-color); color: var(--primary-color); margin-top: 10px; font-size: 0.9rem; padding: 8px 20px; cursor: pointer; background: transparent;">Sign
+                            Up</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Event Interaction Modal -->
+    <div id="event-modal" class="modal-overlay">
+        <div class="modal-container">
+            <button class="modal-close" id="close-modal">&times;</button>
+
+            <!-- Register Form -->
+            <div id="form-register" class="event-form-content">
+                <h2>Tournament Registration</h2>
+                <p>Register for the Spring Open Tournament below.</p>
+                <form id="registration-form">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" required placeholder="john@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Handicap Index</label>
+                        <input type="number" step="0.1" placeholder="Type Index (Optional)">
+                    </div>
+                    <button type="submit" class="btn btn-primary-solid" style="width: 100%;">Complete
+                        Registration</button>
+                </form>
+            </div>
+
+            <!-- Ticket Booking Form -->
+            <div id="form-tickets" class="event-form-content">
+                <h2>Gala Tickets</h2>
+                <p>Secure your seats at the Charity Dinner Gala.</p>
+                <form id="tickets-form">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" required placeholder="Jane Smith">
+                    </div>
+                    <div class="form-group">
+                        <label>Number of Tickets</label>
+                        <input type="number" min="1" max="10" required value="1">
+                    </div>
+                    <div class="form-group">
+                        <label>Dietary Restrictions</label>
+                        <textarea placeholder="e.g. Vegetarian, Nut Allergy"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary-solid" style="width: 100%;">Purchase Tickets</button>
+                </form>
+            </div>
+
+            <!-- Sign Up Form -->
+            <div id="form-signup" class="event-form-content">
+                <h2>Junior Clinic Sign Up</h2>
+                <p>Sign up your child for the Junior Golf Clinic.</p>
+                <form id="signup-form">
+                    <div class="form-group">
+                        <label>Child's Name</label>
+                        <input type="text" required placeholder="Child's Name">
+                    </div>
+                    <div class="form-group">
+                        <label>Parent/Guardian Email</label>
+                        <input type="email" required placeholder="parent@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Child's Age</label>
+                        <input type="number" min="8" max="14" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary-solid" style="width: 100%;">Sign Up Now</button>
+                </form>
+            </div>
+
+            <!-- Success Message -->
+            <div id="success-screen" class="event-form-content" style="text-align: center; padding: 40px 0;">
+                <i class="fas fa-check-circle" style="font-size: 3rem; color: #2ecc71; margin-bottom: 20px;"></i>
+                <h2>Success!</h2>
+                <p>Your request has been received. Check your email for confirmation details.</p>
+                <button class="btn btn-outline" id="success-close"
+                    style="margin-top: 20px; border-color: var(--primary-color); color: var(--primary-color);">Return to
+                    Events</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Emerald Greens</h3>
+                    <p>Where passion meets the green.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="membership.html">Membership</a>
+                    <a href="events.html">Events</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="social-links">
+                    <h4>Follow Us</h4>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 Emerald Greens Golf Club. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

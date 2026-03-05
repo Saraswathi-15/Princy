@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Emerald Greens Golf Club</title>
+    <meta name="description" content="View the stunning landscapes and facilities of Emerald Greens Golf Club.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-header {
+            background: linear-gradient(rgba(27, 77, 62, 0.8), rgba(27, 77, 62, 0.8)), url('https://images.unsplash.com/photo-1593111774656-7848f1c84180?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            padding: 120px 0 60px;
+            text-align: center;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-golf-ball-tee" style="margin-right: 10px;"></i> Emerald Greens
+            </a>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="membership.html">Membership</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1>Photo Gallery</h1>
+            <p>A glimpse into the beauty of our course and facilities.</p>
+        </div>
+    </header>
+
+    <section class="section gallery-section-video">
+        <video autoplay muted playsinline class="gallery-bg-video" id="gallery-video">
+            <source src="PG BG img.mp4" type="video/mp4">
+            <!-- Fallback image -->
+            <img src="https://images.unsplash.com/photo-1593111774656-7848f1c84180?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80"
+                alt="Gallery Background">
+        </video>
+        <div class="container gallery-content">
+            <div class="gallery-grid">
+                <!-- Primary Subjects -->
+                <div class="gallery-item pos-tl">
+                    <img src="boy.png" alt="Young Golfer">
+                </div>
+                <div class="gallery-item pos-tr">
+                    <img src="Golf clubs.png" alt="Premium Golf Clubs">
+                </div>
+                <div class="gallery-item pos-bl">
+                    <img src="playing.png" alt="Game in Progress">
+                </div>
+
+                <div class="gallery-item pos-br">
+                    <img src="Team img.png" alt="Emerald Greens Team">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Emerald Greens</h3>
+                    <p>Where passion meets the green.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="membership.html">Membership</a>
+                    <a href="events.html">Events</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="social-links">
+                    <h4>Follow Us</h4>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 Emerald Greens Golf Club. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
